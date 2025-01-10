@@ -1,4 +1,4 @@
-![.NET Core](https://github.com/ttrider/PowerShellAsync/workflows/.NET%20Core/badge.svg?branch=master)
+![.NET Core](https://github.com/Luiz-Monad/PowerShellAsync/workflows/nuget-publish/badge.svg?branch=master)
 
 # PowerShellAsync
 base class for async-enabled PowerShell Cmdlets.
@@ -30,6 +30,7 @@ With 3 easy steps you can take advantage of the async programming:
   * [Vladimir Yangurskiy](https://github.com/ttrider) 
   * [pgrefviau](https://github.com/pgrefviau) 
   * [tig](https://github.com/tig)
+  * [luiz-monad](https://github.com/luiz-monad)
 
 # Installation
 
@@ -46,7 +47,7 @@ please take a look at PowerShellAsyncExamples project, it contains an demo Cmdle
 # Contact
 
 
-[Vladimir (software@ttrider.com)](mailto:software@ttrider.com)
+[Luiz (luiz.monad@gmail.com)](mailto:luiz.monad@gmail.com)
 
 
 # License
