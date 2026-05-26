@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <AssemblyName>TTRider.PowerShellAsync</AssemblyName>
     <Version>1.1.0.0</Version>
     <Company>TTRider, L.L.C.</Company>
@@ -9,6 +9,7 @@
     <Description>Base class for async-based cmdlets</Description>
     <Copyright>Copyright TTRider, L.L.C.</Copyright>
     <OutputType>Library</OutputType>
+    <LangVersion>12</LangVersion>
   </PropertyGroup>
 
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
@@ -29,6 +30,6 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="System.Management.Automation" Version="7.0.0" />
+    <PackageReference Include="System.Management.Automation" Version="7.4.6" />
   </ItemGroup>
 </Project>
